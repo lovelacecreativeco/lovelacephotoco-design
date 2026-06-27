@@ -1,0 +1,72 @@
+/**
+ * Lovelace Photo Co. — Color Tokens
+ * Terracotta is the ONLY saturated color. Gold always supports, never leads.
+ * Never use pure white (#FFFFFF) as a background — #FAF7F2 is the floor.
+ */
+
+:root {
+
+  /* ─── BRAND ROLES (base values) ───────────────────────── */
+  --action:               #AF4D02;  /* Terracotta — CTAs, display, brand */
+  --primary:              #AF4D02;
+  --secondary:            #7A5E2A;  /* Antique Gold — eyebrows, rules, attribution */
+  --accent:               #EDE0D0;  /* Warm Linen — alt section bg, card fills */
+  --base:                 #FAF7F2;  /* Warm Cream — page background */
+  --shade:                #2C231E;  /* Espresso — dark sections, footer */
+
+  /* ─── TERRACOTTA RAMP ─────────────────────────────────── */
+  --primary-ultra-light:  #F5DACB;  /* tag fills, blush backgrounds */
+  --primary-light:        #E8B79B;
+  --primary-medium:       #C46F3A;  /* hover */
+  --primary-dark:         #8A3F09;  /* pressed */
+  --primary-ultra-dark:   #45230B;
+  --action-hover:         #8A3F09;
+
+  /* ─── ANTIQUE GOLD RAMP ───────────────────────────────── */
+  --secondary-ultra-light:#F0E6D3;  /* subtle card borders, tag fills */
+  --secondary-light:      #DDD0B0;
+  --secondary-medium:     #B09A65;
+  --secondary-dark:       #5C4520;
+  --secondary-ultra-dark: #3A2B13;
+  --secondary-hover:      #5C4520;
+
+  /* ─── ESPRESSO / NEUTRAL RAMP ─────────────────────────── */
+  --shade-100:            #FAF7F2;  /* page bg */
+  --shade-200:            #EDE0D0;  /* linen alt bg */
+  --shade-300:            #D4C0A8;
+  --shade-400:            #C4A882;  /* warm mid */
+  --shade-500:            #A8907A;
+  --shade-600:            #8C7B6A;  /* muted text */
+  --shade-700:            #6B5B4E;
+  --shade-800:            #453C34;  /* body text */
+  --shade-900:            #2C231E;  /* dark sections */
+
+  /* ─── TRANSPARENCY VARIANTS ───────────────────────────── */
+  --action-trans-10:      rgba(175,77,2,0.1);
+  --action-trans-20:      rgba(175,77,2,0.2);
+  --secondary-trans-20:   rgba(122,94,42,0.2);
+  --secondary-trans-30:   rgba(122,94,42,0.3);
+  --shade-trans-60:       rgba(44,35,30,0.6);
+  --shade-trans-80:       rgba(44,35,30,0.8);
+  --white:                #FFFFFF;  /* button text ONLY — never a background */
+
+  /* ─── SEMANTIC ALIASES ────────────────────────────────── */
+  --bg-page:              var(--base);     /* #FAF7F2 cream */
+  --bg-alt:               var(--accent);   /* #EDE0D0 linen */
+  --bg-dark:              var(--shade);    /* #2C231E espresso */
+  --bg-cta:               var(--action);   /* #AF4D02 terracotta */
+  --surface-card:         var(--base);
+  --surface-card-dark:    var(--shade-900);
+
+  --text-heading:         var(--action);   /* terracotta headlines */
+  --text-body:            var(--shade-800); /* warm brown */
+  --text-muted:           var(--shade-600); /* warm gray */
+  --text-eyebrow:         var(--secondary); /* gold kicker/label */
+  --text-on-dark:         var(--shade-100); /* cream on espresso */
+  --text-on-dark-muted:   rgba(250,247,242,0.65);
+  --text-on-action:       var(--shade-100); /* cream on terracotta */
+
+  --border-line:          var(--accent);    /* hairline dividers */
+  --focus-ring:           var(--action-trans-10);
+  --ghost-text:           #F0EBE4;          /* oversized decorative background text */
+}

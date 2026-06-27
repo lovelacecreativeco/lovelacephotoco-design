@@ -1,0 +1,30 @@
+/**
+ * Lovelace Photo Co. — Spacing & Layout Tokens (ACSS T-shirt scale)
+ */
+
+:root {
+
+  /* ─── SPACING SCALE ───────────────────────────────────── */
+  --space-xs:   8px;    /* icon gaps, tight inline */
+  --space-s:    16px;   /* small element gaps, form fields */
+  --space-m:    24px;   /* card padding, content gaps */
+  --space-l:    40px;   /* section inner padding */
+  --space-xl:   64px;   /* hero padding */
+  --space-xxl:  96px;   /* large full-bleed blocks */
+
+  /* ─── SECTION RHYTHM ──────────────────────────────────── */
+  --section-space-s:  40px;
+  --section-space-m:  64px;
+  --section-space-l:  96px;
+  --section-space-xl: 128px;
+
+  /* ─── GAPS ────────────────────────────────────────────── */
+  --grid-gap:      16px;
+  --content-gap:   12px;
+  --container-gap: 24px;
+  --gutter:        24px;
+
+  /* ─── LAYOUT ──────────────────────────────────────────── */
+  --content-width:      1200px;
+  --content-width-safe: calc(var(--content-width) - (var(--gutter) * 2));
+}

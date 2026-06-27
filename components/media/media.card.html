@@ -1,0 +1,31 @@
+<!-- @dsCard group="Components" viewport="900x360" name="Media — Instax Strip" subtitle="Drag-to-scroll instant photos, tilted and overlapping, with script captions" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { margin: 0; background: var(--accent); font-family: var(--font-primary); }
+  #root::-webkit-scrollbar, div::-webkit-scrollbar { display: none; }
+</style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script src="../../_ds_bundle.js"></script>
+  <script type="text/babel">
+    const { InstaxStrip } = window.LovelacePhotoCoDesign_8aad7d;
+    const img = (id) => `https://images.unsplash.com/photo-${id}?w=400&q=80&auto=format&fit=crop`;
+    const photos = [
+      { image: img('1519741497674-611481863552'), caption: 'first look' },
+      { image: img('1469371670807-013ccf25f16a'), caption: 'the vows' },
+      { image: img('1606216794074-735e91aa2c92'), caption: 'golden hour' },
+      { image: img('1522673607200-164d1b6ce486'), caption: 'last dance' },
+      { image: img('1583939003579-730e3918a45a'), caption: 'just married' },
+    ];
+    ReactDOM.createRoot(document.getElementById('root')).render(<InstaxStrip photos={photos} />);
+  </script>
+</body>
+</html>

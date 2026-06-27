@@ -1,0 +1,35 @@
+/**
+ * Lovelace Photo Co. — Borders, Radii, Shadows, Motion, Z-index
+ * Radii are tight (3px buttons, 6px cards). Shadows are warm-toned & soft.
+ */
+
+:root {
+
+  /* ─── RADIUS ──────────────────────────────────────────── */
+  --radius-s:    3px;    /* buttons, inputs */
+  --radius-m:    6px;    /* cards */
+  --radius-l:    10px;   /* larger cards, modals */
+  --radius-pill: 20px;   /* tags/badges */
+
+  /* ─── BORDERS ─────────────────────────────────────────── */
+  --border-subtle: 0.5px solid #EDE0D0;      /* @kind other */
+  --border-gold:   0.5px solid #7A5E2A;      /* @kind other */
+  --border-action: 1.5px solid #AF4D02;      /* @kind other */
+  --border-dark:   0.5px solid rgba(122,94,42,0.2); /* @kind other */
+
+  /* ─── SHADOWS (warm espresso-tinted) ──────────────────── */
+  --shadow-s: 0 1px 3px rgba(44,35,30,0.08);
+  --shadow-m: 0 4px 12px rgba(44,35,30,0.1);
+  --shadow-l: 0 8px 24px rgba(44,35,30,0.12);
+
+  /* ─── MOTION ──────────────────────────────────────────── */
+  --transition:      all 0.2s ease;  /* @kind other */
+  --transition-slow: all 0.35s ease; /* @kind other */
+
+  /* ─── Z-INDEX ─────────────────────────────────────────── */
+  --z-ghost: 0;   /* @kind other */
+  --z-base:  1;   /* @kind other */
+  --z-float: 2;   /* @kind other */
+  --z-nav:   10;  /* @kind other */
+  --z-modal: 100; /* @kind other */
+}

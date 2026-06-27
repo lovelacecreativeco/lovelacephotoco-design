@@ -1,0 +1,15 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Section backgrounds" subtitle="Sections shift color rather than use borders: cream → linen → espresso → terracotta." -->
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  body{margin:0;background:var(--base);padding:0;font-family:var(--font-primary)}
+  .row{display:grid;grid-template-columns:repeat(4,1fr);height:150px}
+  .cell{display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
+  .n{font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+  .h{font-size:9px;opacity:.7;margin-top:3px}
+</style></head>
+<body><div class="row">
+  <div class="cell" style="background:#FAF7F2"><span class="n" style="color:#AF4D02">Cream</span><span class="h" style="color:#8C7B6A">#FAF7F2 · page</span></div>
+  <div class="cell" style="background:#EDE0D0"><span class="n" style="color:#AF4D02">Linen</span><span class="h" style="color:#7A5E2A">#EDE0D0 · alt</span></div>
+  <div class="cell" style="background:#2C231E"><span class="n" style="color:#FAF7F2">Espresso</span><span class="h" style="color:#B09A65">#2C231E · dark</span></div>
+  <div class="cell" style="background:#AF4D02"><span class="n" style="color:#FAF7F2">Terracotta</span><span class="h" style="color:rgba(250,247,242,.75)">#AF4D02 · CTA</span></div>
+</div></body></html>

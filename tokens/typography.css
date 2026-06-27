@@ -1,0 +1,50 @@
+/**
+ * Lovelace Photo Co. — Typography Tokens
+ * Odibee Sans = display (never < 18px). Mr Dafoe = script accent (never standalone).
+ * Overpass = everything else (body, nav, forms, buttons).
+ */
+
+:root {
+
+  /* ─── FONT STACKS ─────────────────────────────────────── */
+  --font-primary:   'Overpass', sans-serif;     /* body, UI, nav, forms */
+  --font-secondary: 'Mr Dafoe', cursive;        /* script accent ONLY */
+  --font-display:   'Odibee Sans', sans-serif;  /* headlines, stats */
+
+  /* Semantic aliases */
+  --font-body:      var(--font-primary);
+  --font-script:    var(--font-secondary);
+  --font-heading:   var(--font-display);
+
+  /* ─── HEADING SIZES (fluid) ───────────────────────────── */
+  --h1:  clamp(38px, 6vw, 72px); /* @kind font */
+  --h2:  clamp(24px, 4vw, 36px); /* @kind font */
+  --h3:  clamp(18px, 2.5vw, 24px); /* @kind font */
+  --h4:  18px;
+
+  /* ─── TEXT SIZES ──────────────────────────────────────── */
+  --text-xs:   9px;
+  --text-s:    12px;
+  --text-m:    15px;   /* base body */
+  --text-l:    17px;
+  --text-xl:   20px;
+  --text-xxl:  24px;
+
+  /* ─── LINE HEIGHTS ────────────────────────────────────── */
+  --heading-line-height: 0.95;   /* Odibee Sans — very tight */
+  --script-line-height:  1.3;    /* Mr Dafoe */
+  --text-line-height:    1.75;   /* Overpass body */
+
+  /* ─── LETTER SPACING ──────────────────────────────────── */
+  --heading-letter-spacing: 0.02em;
+  --eyebrow-letter-spacing: 0.16em;
+  --nav-letter-spacing:     0.12em;
+  --btn-letter-spacing:     0.05em;
+  --label-letter-spacing:   0.08em;
+
+  /* ─── FONT WEIGHTS ────────────────────────────────────── */
+  --weight-light:   300;
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semi:    600;
+}

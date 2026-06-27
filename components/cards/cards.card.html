@@ -1,0 +1,42 @@
+<!-- @dsCard group="Components" viewport="700x540" name="Cards — Work, Venue, Dark, Pricing" subtitle="Portfolio, venue, process, and transparent-pricing cards" -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  body { margin: 0; background: var(--base); padding: 26px 30px; font-family: var(--font-primary); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; align-items: start; }
+  .col { display: flex; flex-direction: column; gap: 16px; }
+</style>
+</head>
+<body>
+  <div id="root"></div>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script src="../../_ds_bundle.js"></script>
+  <script type="text/babel">
+    const { WorkCard, VenueCard, DarkCard, PricingCard } = window.LovelacePhotoCoDesign_8aad7d;
+    const P1 = "https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80&auto=format&fit=crop";
+    const P2 = "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=300&q=80&auto=format&fit=crop";
+    function Demo() {
+      return (
+        <div className="grid">
+          <WorkCard image={P1} couple="Jordan & Sam" location="Ojai" date="Oct 2025" featured height={220} />
+          <div className="col">
+            <VenueCard image={P2} kicker="Ojai Valley" title="The Ranch at Live Oak"
+              body="Golden-hour ceremony under century oaks." />
+            <DarkCard step="01" title="We meet" body="Coffee or a call — no pressure, just getting to know you." />
+          </div>
+          <PricingCard name="The Full Day" price="$5,400" cadence="starting"
+            blurb="the whole story"
+            features={['10 hours coverage', 'Two photographers', '600+ edited images']}
+            featured />
+        </div>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<Demo />);
+  </script>
+</body>
+</html>
